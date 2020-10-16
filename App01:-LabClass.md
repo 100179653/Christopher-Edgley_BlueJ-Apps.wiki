@@ -18,7 +18,7 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 *To be completed by the student*   
 
 [Requirements Testing Part 1](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/pull/1/commits/8caf536147435530d7ab5d4df3eb8ee48dc4fd3a)   
-[Requirements Testing Part 2]()   
+[Requirements Testing Part 2](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/pull/1/commits/cf1e5d6d41011633381e050ee44b2917e6b11097)   
 
 *These links should go the the testing files in the repository code*
 ## Evaluation
