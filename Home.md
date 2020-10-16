@@ -3,7 +3,7 @@
 I enrolled onto the course due to wanting to experience myself further into the world of computing. I have always have a fascination with the hardware front but I want to learn more about the software to verse myself better in the industry.
 ## CO452 Lesson : Fri 9am-12pm Andrew 
 ## Course Work Assessment Part A
-1. [App01: LabClass]()   
+1. [App01: LabClass](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/wiki/App01:-LabClass)   
 2. [App02: Ticket Machine]()   
 3. [App03: Student Grades]()   
 4. [App04: Stock Management]()
