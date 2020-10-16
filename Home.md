@@ -1,7 +1,7 @@
-# Wiki Home Page: Andrei Cruceru ID: 21901339
-## BSc Cyber Security
-A paragraph of your interests in computing and why you enrolled in your course
-## CO452 Lesson : Tue 10:30 Nick (moved to Fri 10:30)
+# Wiki Home Page: Christopher Edgley ID: 22027769
+## BSc Hons (Computing)
+I enrolled onto the course due to wanting to experience myself further into the world of computing. I have always have a fascination with the hardware front but I want to learn more about the software to verse myself better in the industry.
+## CO452 Lesson : Fri 9am-12pm Andrew 
 ## Course Work Assessment Part A
 1. [App01: LabClass]()   
 2. [App02: Ticket Machine]()   
