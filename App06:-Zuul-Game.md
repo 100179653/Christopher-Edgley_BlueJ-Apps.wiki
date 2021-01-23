@@ -54,9 +54,9 @@ The design must be an extension of this basic design.
 4. Picking up each item
 5. Using each item
 6. Using each command word
-7. Updating the player status and score
-[App06 Tests 1-10](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06%20Tests%201-10.txt)
-[App06 Tests 11-20](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06%20Tests%2011-20.txt)
+7. Updating the player status and score  
+[App06 Tests 1-10](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06%20Tests%201-10.txt)  
+[App06 Tests 11-20](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06%20Tests%2011-20.txt)  
 
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
