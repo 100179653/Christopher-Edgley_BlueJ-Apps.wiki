@@ -1,4 +1,5 @@
 # App06: Zuul Game Console Application
+## Collaboration task: Phill Horrocks & Chris Edgley
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
@@ -19,44 +20,64 @@ The game prototype must include the following new features:-
 3. A Map object that contains a set of interconnected rooms
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
-## Example Zuul Rooms
-![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
+## The Game Map
+![Game map](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/game_map.png)
 ## Example of Game Requirements
-Out game will consist of 12 rooms based on the classic Colossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+Out game will consist of 12 rooms based on the classic C-lossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+[Text for room descriptions](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/room_descriptions_app06.txt)
 ### Item List
 1. Tennis racquet
 2. Ball can't be picked up without having a tennis racquet.
 
 ## Software Design
-### Site Map 
-### 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06_use_case.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
-## Black Box Testing (40 marks for 20 Black Box Tests) 
-[https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/app06_black_box.pdf]
-| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
-|:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+![Basic Design](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06_uml.jpg)
+*The student should include a more detailed Class Diagram *
+## Black Box Testing (40 marks for 20 Black Box Tests)
+*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+
+[Black Box Test](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/app06_black_box.pdf)
+
+  
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
 1. Going into each of the rooms
 2. Winning the game
-3. Loosing the game
+3. Losing the game
 4. Picking up each item
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-   
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+1. BlueJ was difficult to work with due to crashing and slow IDE.
+2. Testing could become laborious due to the number of rooms and interactivity needed.
+3. The output of the terminal could have utilised colour, sadly BlueJ does now allow this.
+4. At various points, it would have been nice to have a 'press any key to continue' - this is impossible with the BlueJ terminal.
+5. Collaboration was awkward as the IDE would often write changes to the Git structure with no reason making managing the repo difficult.
+6. Writing room descriptions to fit into the terminal window was especially taxing.
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. The game could be networked with a number of other live players in real time.
+2. As point 1, this could be made to add collaboration on tasks.
+3. The number of interactive elements could be increased.
+4. Single commands for direction could be implemented to improve input efficiency.
+5. The mechanism for utilising keys to unlock doors could be improved.
+6. There could be a method which simply marks a particular door or area with a boolean, either locked or unlocked.
+7. There could be other characters introduced who can offer items in return for other items.
+8. Introduction of a teleportation system to take players to a random room in the game map.
+9. Directions could be expanded to include NE, NW, SE and SW plus crawl, stand etc.
+10. Poisoned food could be introduced to harm the player.
+11. In our game, the player's oxygen is the driver to get to the end, a timer could also be introduced to ramp up the tension.
+12. The addition of graphics.
+13. The addition of a GUI with 'point and click' to make navigation quicker.
+14. String commands together to form an English-like structure.
+15. The player could be chased by an antagonist, and if caught, the game would end.
