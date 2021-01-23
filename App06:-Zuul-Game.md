@@ -35,22 +35,19 @@ Out game will consist of 12 rooms based on the classic C-lossal Cave Adventure a
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
+
 ![Use Case Diagram](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06_use_case.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a class diagram of their completed game* 
+
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06_uml.jpg)
-*The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+
 
 [Black Box Test](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/app06_black_box.pdf)
 
   
 ## Game Walkthroughs (Testing 40% of total)
-*To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
-These walkthroughs should include*
 1. Going into each of the rooms
 2. Winning the game
 3. Losing the game
