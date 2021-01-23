@@ -22,12 +22,14 @@ The game prototype must include the following new features:-
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Example of Game Requirements
-Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+Out game will consist of 12 rooms based on the classic Colossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
 ### Item List
 1. Tennis racquet
 2. Ball can't be picked up without having a tennis racquet.
 
 ## Software Design
+### Site Map 
+### 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 *The student should add a use case diagram summarising the functionality of the game* 
 ![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
@@ -35,9 +37,8 @@ Out game will consist of 12 rooms based on the classic Calossal Cave Adventure a
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
 ![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
-*The student should include a more detailed Class Diagram *
-## Black Box Testing (40 marks for 20 Black Box Tests)
-*Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+## Black Box Testing (40 marks for 20 Black Box Tests) 
+[https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/app06_black_box.pdf]
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
