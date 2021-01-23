@@ -5,7 +5,10 @@
 ## Description (10 Marks)
 
  You awake, groggily, your vision blurred, eyes rolling around. The piercing wailing of the ship’s alarm system is bringing you round faster than your concussion would like. “WARNING: HULL BREACH. WARNING: HULL BREACH. LIFE SUPPORT SYSTEMS CRITICAL. APPROXIMATE TIME TO OXYGEN DEPLETION 3 MINUTES”. Your eyes make out the flashing of the alarm lights and the warning messages flashing on the ship’s main console. There is a clock on the console, counting down the minutes. You pick yourself up and manage to stagger to the ship’s console and turn off the cacophonous noise of the alarm. Slowly, eye’s still going in and out of focus, you bring up the ship’s schematic and damage report on the computer. The damage report states that the ship's quarters have sustained critical damage and no life forms are being reported. Your crew is gone. Just then, your suit reports a critical oxygen leak - your oxygen tank has taken damage and is losing pressure fast. The suit damage report states you have less than 2 minutes of oxygen remaining. You realise you don’t have enough oxygen to make it to the escape pod in time, unless of course you can find replacement oxygen… Your objective is to locate oxygen and explore the failing ship to find objects to aid your escape. Good luck.
-   
+
+## Code Link
+[Link to App06 Repo](https://github.com/eighteentee/app06)
+
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
 * [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
@@ -55,7 +58,9 @@ These walkthroughs should include*
 5. Using each item
 6. Using each command word
 7. Updating the player status and score
-![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
+[App06 Tests 1-10](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06%20Tests%201-10.txt)
+[App06 Tests 11-20](https://github.com/eighteentee/phill_horrocks-bluej-apps/blob/master/wiki_images/App06/App06%20Tests%2011-20.txt)
+
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 1. BlueJ was difficult to work with due to crashing and slow IDE.
