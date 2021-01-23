@@ -3,7 +3,8 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
+
+ You awake, groggily, your vision blurred, eyes rolling around. The piercing wailing of the ship’s alarm system is bringing you round faster than your concussion would like. “WARNING: HULL BREACH. WARNING: HULL BREACH. LIFE SUPPORT SYSTEMS CRITICAL. APPROXIMATE TIME TO OXYGEN DEPLETION 3 MINUTES”. Your eyes make out the flashing of the alarm lights and the warning messages flashing on the ship’s main console. There is a clock on the console, counting down the minutes. You pick yourself up and manage to stagger to the ship’s console and turn off the cacophonous noise of the alarm. Slowly, eye’s still going in and out of focus, you bring up the ship’s schematic and damage report on the computer. The damage report states that the ship's quarters have sustained critical damage and no life forms are being reported. Your crew is gone. Just then, your suit reports a critical oxygen leak - your oxygen tank has taken damage and is losing pressure fast. The suit damage report states you have less than 2 minutes of oxygen remaining. You realise you don’t have enough oxygen to make it to the escape pod in time, unless of course you can find replacement oxygen… Your objective is to locate oxygen and explore the failing ship to find objects to aid your escape. Good luck.
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
