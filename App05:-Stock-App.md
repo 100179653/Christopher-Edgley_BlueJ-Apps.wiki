@@ -37,14 +37,11 @@ Once the basic menu is working then extend the menu to offer the following addit
 ![UML: Use Case Diagram](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/blob/master/Use%20Case%20Diagram.png)
 
 ### UML: Class Diagram (10 marks)
-#### Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
 
 ![UML: Class Diagram](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/blob/master/Class%20Diagram%20For%20App05.png)   
 ## Testing
 
 ### Black Box Testing (10 marks)
-*The student must complete the following black box tests.  The actual product name and id can be changed*
 
 [Black Box Tests](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/blob/master/Black%20Box%20Tests%20for%20App05.pdf)
 
