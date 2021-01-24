@@ -46,17 +46,16 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 ### Black Box Testing (10 marks)
 *The student must complete the following black box tests.  The actual product name and id can be changed*
 
-![Black Box Tests]()
+[Black Box Tests](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/blob/master/Black%20Box%20Tests%20for%20App05.pdf)
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Test Terminal Document](https://github.com/100179653/Christopher-Edgley_BlueJ-Apps/blob/master/App05%20testing.txt)
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+* We would need to add a proper UI to it, to make it far more appealing and usable
+* We would need this to be placed on a server to enable multiples instances can update stock
+* We would need to account for more error handling, such as a user making constant mistakes (help button to message a manager?)
+* We would need for it to be much more quick and efficient in order to keep up with Amazon's stock
+* We would need to up the limit current on the app (limit is 100) in order to meet the amount of stock
 
 
